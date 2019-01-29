@@ -1,0 +1,1 @@
+EquipPlace is an enum containing different slots used to symbolise right and left hand and body
