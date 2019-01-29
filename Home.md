@@ -16,3 +16,7 @@ you have enough exp yoou will lvl up, restoring you to full health, gaining heal
 attack bonus and damage.
 The UI also shows you which items you have and what items you have equiped. The BasicInfo window 
 displays your health, mana, attack bonus, armor and exp
+
+
+This game has taken a lot of inspiration from Almas' Zephyria game, and could not have been made without it.
+So i give Special Thanks to Almas
