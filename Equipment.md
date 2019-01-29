@@ -1,0 +1,1 @@
+Equipment is an interface between playerComponent/Profession and Armor and Weapon
