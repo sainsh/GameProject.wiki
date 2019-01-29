@@ -1,0 +1,1 @@
+Config contains tileSize mapHeight and mapWidth and is used to change map layout
