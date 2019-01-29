@@ -1,0 +1,1 @@
+Human implements Race and contains stats of a human, like starting health and mana and which profficiencies the player has for armor and weapons
