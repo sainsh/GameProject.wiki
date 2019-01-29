@@ -1,0 +1,1 @@
+ProfessionComponent is a Component and is used to bind a Profession to a player entity.
