@@ -1,0 +1,1 @@
+GameProjectType is an enum containing different types used in entities to differentiate them
