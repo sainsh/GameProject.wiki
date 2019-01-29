@@ -1,0 +1,1 @@
+RaceComponent is a Component. It is used to bind a Race to a playerEntity and is also used by the playerComponent
