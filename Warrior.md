@@ -1,0 +1,1 @@
+Warrior implements Profession and contains stats of a warrior, like starting health and mana and which profficiencies the player has for armor and weapons and adds starting equipment to the playerComponent
