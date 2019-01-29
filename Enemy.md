@@ -1,0 +1,1 @@
+Enemy is an inteface between EnemyComponent and Thug, Cultist,Brute and Boss
