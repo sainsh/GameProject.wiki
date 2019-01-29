@@ -1,0 +1,1 @@
+Race is an interface between playerComponent and Human,Elf or Dwarf, only Human is implemented in 0.1
