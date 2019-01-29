@@ -1,0 +1,1 @@
+Profession is an interface between playerComponent and Warrior, Rogue and Mage, only Warrior is implemented in 0.1
