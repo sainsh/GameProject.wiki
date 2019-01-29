@@ -1,0 +1,1 @@
+EnemyComponent is a Component and is used to bind an Enemy to an enemy entity
